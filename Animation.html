@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* تنسيق الحاوية الكبرى (الخلفية) */
+        #imgModal {
+            position: absolute;   /* لجعلها تطفو فوق الصفحة */
+            top: 0;
+            left: 0;
+            width: 100%;          /* ملء العرض بالكامل */
+            height: 100%;         /* ملء الطول بالكامل */
+            background-color:rgba(211,211,211,0.44); /* لون الخلفية */
+            z-index: 999;         /* لضمان ظهورها فوق أي عنصر آخر في الصفحة */
+            display: none;
+        }
+
+        /* تنسيق الصورة الموجودة داخل الحاوية لجعلها في المنتصف تماماً */
+        #imgModal img {
+            position: absolute;   /* وضع حر داخل الحاوية الرمادية */
+            top: 50%;             /* دفع الصورة لتبدأ من نصف طول الشاشة */
+            left: 50%;            /* دفع الصورة لتبدأ من نصف عرض الشاشة */
+            /* تحريك الصورة للخلف بمقدار نصف حجمها لتتوسط الشاشة بدقة */
+            transform: translate(-50%, -50%);
+        }
+        /* تنسيق زر الإغلاق (Exit) ووضعه في زاوية الصورة */
+        #imgModal button {
+            position: absolute;
+            top: 17%;
+            left: 81%;
+        }
+    </style>
+    </style>
+</head>
+<body>
+<div id="imgModal" >
+    <img src="images/Desert.jpg"
+         id="currentImage"
+         width="70%" height="70%"
+         class="border shadow shadow-lg rounded"
+         alt="">
+
+    <button id="closeImgModal" class="btn btn-sm btn-danger">
+        Exit
+    </button>
+</div>
+
+
+
+
+
+
+
+<div class="container my-5">
+    <div class="row text-center">
+
+        <div class="col-12 col-md-4">
+            <img src="Rose_garden/sheraa.jpeg"
+                 class="rounded shadow popup img-fluid"
+                 width="200"
+                 height="200"
+                 alt="">
+        </div>
+
+        <div class="col-12 col-md-4">
+            <img src="Rose_garden/sheraa.jpeg"
+                 class="rounded shadow popup img-fluid"
+                 width="200"
+                 height="200"
+                 alt="">
+        </div>
+
+        <div class="col-12 col-md-4">
+            <img src="Rose_garden/sheraa.jpeg"
+                 class="rounded shadow popup img-fluid"
+                 width="200"
+                 height="200"
+                 alt="">
+        </div>
+
+    </div>
+</div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="js/Animation.js"></script>
+</body>
+</html>
